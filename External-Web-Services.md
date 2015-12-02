@@ -30,5 +30,5 @@ https://developers.google.com/maps/documentation/javascript/examples/map-geoloca
 
 https://developers.google.com/places/android-api/current-place
 
-* Facebook Page of location:
+###  Facebook Page of location:
 https://developers.facebook.com/docs/graph-api
