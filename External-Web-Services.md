@@ -14,7 +14,7 @@ https://developers.google.com/maps/documentation/javascript/places#radar_search_
 https://developers.google.com/maps/documentation/javascript/places#place_details
 https://developers.google.com/places/android-api/place-details
 
-* Places types: 
+* Places types (e.g. airport, atm, bank, bus_station, cafe, gas_station, restaurant, etc.):
 
 https://developers.google.com/places/supported_types
 
