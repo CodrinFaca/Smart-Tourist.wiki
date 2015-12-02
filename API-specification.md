@@ -1,4 +1,4 @@
-#%RAML 0.8
+> #%RAML 0.8
 ---
   title: Smart Tourist API
   version: v1
@@ -105,4 +105,4 @@
 			description: gets the information regarding a point of interest
 			responses:
 				200:
-					body: PointOfInterestDto		 
+					body: PointOfInterestDto		
