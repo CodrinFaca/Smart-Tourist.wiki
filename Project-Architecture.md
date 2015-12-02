@@ -7,6 +7,9 @@ The server is a multi-layer ASP.NET MVC application, as described below:
 * The Application Layer - will expose the application logic. This is where the services can be found.
 * The Web (Client) Layer - will contain the front-end and the web API.
 
+Data Input-Output
+![Input Output](images/Input-Output Diagram.png)
+
 The Android mobile application is a client application that will be used to display data retrieved by server and using Google Places API for Android. Some of the main features provided by this API that will be used are described below:
 
 * Autocomplete when searching for a place - The autocomplete service in the Google Places API for Android returns place predictions in response to a text-based location search query
