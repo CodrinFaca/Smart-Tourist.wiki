@@ -29,3 +29,6 @@ https://developers.google.com/places/android-api/placepicker
 https://developers.google.com/maps/documentation/javascript/examples/map-geolocation
 
 https://developers.google.com/places/android-api/current-place
+
+* Facebook Page of location:
+https://developers.facebook.com/docs/graph-api
