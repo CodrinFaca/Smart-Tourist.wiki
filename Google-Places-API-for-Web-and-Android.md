@@ -1,0 +1,31 @@
+**Google Places API for Web and Android**
+
+* Autocomplete when searching for a place:  
+
+https://developers.google.com/maps/documentation/javascript/places-autocomplete  
+
+https://developers.google.com/places/android-api/autocomplete
+
+* Radar search: search for places within a specified search radius by keyword, type or name
+
+https://developers.google.com/maps/documentation/javascript/places#radar_search_requests
+
+* Point of interest details: name, address, telephone number, website, type, location, rating etc.
+
+https://developers.google.com/maps/documentation/javascript/places#place_details
+
+https://developers.google.com/places/android-api/place-details
+
+* Places types: 
+
+https://developers.google.com/places/supported_types
+
+* Place picker:
+
+https://developers.google.com/places/android-api/placepicker
+
+* Current place:
+
+https://developers.google.com/maps/documentation/javascript/examples/map-geolocation
+
+https://developers.google.com/places/android-api/current-place
