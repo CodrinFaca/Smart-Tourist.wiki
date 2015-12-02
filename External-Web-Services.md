@@ -1,3 +1,5 @@
+### Google Maps API and Google Places API
+
 * Autocomplete when searching for a place:  
 
 https://developers.google.com/maps/documentation/javascript/places-autocomplete  
