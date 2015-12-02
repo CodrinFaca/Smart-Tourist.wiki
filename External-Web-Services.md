@@ -5,7 +5,7 @@
 https://developers.google.com/maps/documentation/javascript/places-autocomplete  
 https://developers.google.com/places/android-api/autocomplete
 
-* Radar search: search for places within a specified search radius by keyword, type or name. The Radar Search returns more results than a plain search by keyword, but the results contain fewer fields. However the 'place_id' is a unique identifier that can be used to retrieve more details about the place.
+* Radar search: search for places within a specified search radius by keyword, type or name. The Radar Search returns more results than a plain search by keyword, but the results contain fewer fields. However the place_id is a unique identifier that can be used to retrieve more details about the place.
 
 https://developers.google.com/maps/documentation/javascript/places#radar_search_requests
 
