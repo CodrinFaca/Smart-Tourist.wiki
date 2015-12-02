@@ -1,5 +1,3 @@
-**Google Places API for Web and Android**
-
 * Autocomplete when searching for a place:  
 
 https://developers.google.com/maps/documentation/javascript/places-autocomplete  
