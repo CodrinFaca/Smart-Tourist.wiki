@@ -32,4 +32,5 @@ https://developers.google.com/places/android-api/current-place
 
 ###  Facebook API:
 * Find locations by coordinates:
+
 https://developers.facebook.com/docs/graph-api
